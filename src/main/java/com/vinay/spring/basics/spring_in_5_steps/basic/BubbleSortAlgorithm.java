@@ -1,4 +1,4 @@
-package com.vinay.spring.basics.spring_in_5_steps;
+package com.vinay.spring.basics.spring_in_5_steps.basic;
 
 import org.springframework.stereotype.Component;
 
